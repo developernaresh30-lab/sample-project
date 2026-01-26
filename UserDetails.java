@@ -4,4 +4,5 @@ public class UserDetails {
     private String userAddress;
     private String aadhar;
     private String mobileNo;
+    private int userAge;
 }
